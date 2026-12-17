@@ -1,0 +1,193 @@
+{
+ "dataset": 132,
+ "column": "Text",
+ "target": "oh_label",
+ "n_raw": 14881,
+ "n_clean": 14878,
+ "n_classes": 2,
+ "n_used": 5000,
+ "results": {
+  "bow+nb": {
+   "f1_macro": 0.803398308580858,
+   "accuracy": 0.878,
+   "cv_f1_macro": 0.7922053733865385,
+   "params": {
+    "alpha": 1.5783879853890563,
+    "fit_prior": true
+   },
+   "time_s": 1.2
+  },
+  "bow+lr": {
+   "f1_macro": 0.8021792449037031,
+   "accuracy": 0.877,
+   "cv_f1_macro": 0.7967416943463691,
+   "params": {
+    "C": 2.2364202820542705,
+    "max_iter": 895
+   },
+   "time_s": 1.8
+  },
+  "bow+svm": {
+   "f1_macro": 0.7912665943057526,
+   "accuracy": 0.88,
+   "cv_f1_macro": 0.760407328398968,
+   "params": {
+    "C": 1.5783879853890563,
+    "degree": 3,
+    "gamma": 0.12778531518898434
+   },
+   "time_s": 20.3
+  },
+  "bow+knn": {
+   "f1_macro": 0.5375843680737313,
+   "accuracy": 0.797,
+   "cv_f1_macro": 0.49227067646360473,
+   "params": {
+    "leaf_size": 42,
+    "n_neighbors": 9
+   },
+   "time_s": 3.6
+  },
+  "bow+rf": {
+   "f1_macro": 0.7343507135792002,
+   "accuracy": 0.859,
+   "cv_f1_macro": 0.7132051185439563,
+   "params": {
+    "max_depth": 42,
+    "max_features": "sqrt",
+    "min_samples_leaf": 3,
+    "min_samples_split": 4,
+    "n_estimators": 128
+   },
+   "time_s": 25.4
+  },
+  "tf-idf+nb": {
+   "f1_macro": 0.7614718031609196,
+   "accuracy": 0.83,
+   "cv_f1_macro": 0.7449623320026898,
+   "params": {
+    "alpha": 0.0010340016434251915,
+    "fit_prior": false
+   },
+   "time_s": 1.1
+  },
+  "tf-idf+lr": {
+   "f1_macro": 0.751996607026044,
+   "accuracy": 0.862,
+   "cv_f1_macro": 0.68367244044716,
+   "params": {
+    "C": 6.6360850776123375,
+    "max_iter": 731
+   },
+   "time_s": 1.5
+  },
+  "tf-idf+svm": {
+   "f1_macro": 0.8202874182916948,
+   "accuracy": 0.882,
+   "cv_f1_macro": 0.793266685853676,
+   "params": {
+    "C": 6.6360850776123375,
+    "degree": 3,
+    "gamma": 3.0662510776734475
+   },
+   "time_s": 19.0
+  },
+  "tf-idf+knn": {
+   "f1_macro": 0.440278726399858,
+   "accuracy": 0.773,
+   "cv_f1_macro": 0.44393287570908946,
+   "params": {
+    "leaf_size": 26,
+    "n_neighbors": 37
+   },
+   "time_s": 3.3
+  },
+  "tf-idf+rf": {
+   "f1_macro": 0.7265767407947503,
+   "accuracy": 0.856,
+   "cv_f1_macro": 0.7251884285543934,
+   "params": {
+    "max_depth": 42,
+    "max_features": "sqrt",
+    "min_samples_leaf": 3,
+    "min_samples_split": 4,
+    "n_estimators": 128
+   },
+   "time_s": 25.6
+  },
+  "word2vec+nb": {
+   "f1_macro": null,
+   "accuracy": null,
+   "error": "Negative values in data passed to MultinomialNB (input X)."
+  },
+  "word2vec+lr": {
+   "f1_macro": 0.4493917614324624,
+   "accuracy": 0.775,
+   "cv_f1_macro": 0.4438015234254586,
+   "params": {
+    "C": 6.6360850776123375,
+    "max_iter": 731
+   },
+   "time_s": 1.4
+  },
+  "word2vec+svm": {
+   "f1_macro": 0.5863637930440178,
+   "accuracy": 0.808,
+   "cv_f1_macro": 0.583303172963953,
+   "params": {
+    "C": 6.6360850776123375,
+    "degree": 3,
+    "gamma": 3.0662510776734475
+   },
+   "time_s": 19.5
+  },
+  "word2vec+knn": {
+   "f1_macro": 0.6971998431395908,
+   "accuracy": 0.817,
+   "cv_f1_macro": 0.6762245012472965,
+   "params": {
+    "leaf_size": 42,
+    "n_neighbors": 9
+   },
+   "time_s": 2.9
+  },
+  "word2vec+rf": {
+   "f1_macro": 0.676155377241109,
+   "accuracy": 0.829,
+   "cv_f1_macro": 0.6535270129655723,
+   "params": {
+    "max_depth": 42,
+    "max_features": "sqrt",
+    "min_samples_leaf": 3,
+    "min_samples_split": 4,
+    "n_estimators": 128
+   },
+   "time_s": 60.1
+  }
+ },
+ "vectorizer_params": {
+  "bow": {
+   "binary": "True",
+   "max_df": "0.8",
+   "max_features": "5000",
+   "min_df": "1",
+   "ngram_range": "(1, 2)"
+  },
+  "tf-idf": {
+   "max_df": "0.8",
+   "max_features": "5000",
+   "min_df": "1",
+   "ngram_range": "(1, 2)",
+   "norm": "l1"
+  },
+  "word2vec": {
+   "hs": "0",
+   "min_count": "10",
+   "sg": "0",
+   "vector_size": "100",
+   "window": "7",
+   "workers": "1"
+  }
+ },
+ "time_s": 202.0
+}

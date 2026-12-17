@@ -1,0 +1,181 @@
+{
+ "dataset": 122,
+ "column": "text",
+ "target": "label",
+ "n_raw": 99990,
+ "n_clean": 99990,
+ "n_classes": 4,
+ "n_used": 5000,
+ "results": {
+  "bow+nb": {
+   "f1_macro": 0.9324959304149085,
+   "accuracy": 0.941,
+   "cv_f1_macro": 0.9141662031087723,
+   "params": {
+    "alpha": 1.7765766649807682,
+    "fit_prior": true
+   },
+   "time_s": 1.0
+  },
+  "bow+lr": {
+   "f1_macro": 0.979096320460181,
+   "accuracy": 0.981,
+   "cv_f1_macro": 0.9757735119576728,
+   "params": {
+    "C": 6.6360850776123375,
+    "max_iter": 731
+   },
+   "time_s": 7.3
+  },
+  "bow+svm": {
+   "f1_macro": 0.9751174164542538,
+   "accuracy": 0.978,
+   "cv_f1_macro": 0.9737604770056288,
+   "params": {
+    "C": 2.2364202820542705,
+    "degree": 4,
+    "gamma": 0.01635461931468242
+   },
+   "time_s": 50.1
+  },
+  "bow+knn": {
+   "f1_macro": 0.6088358935057265,
+   "accuracy": 0.748,
+   "cv_f1_macro": 0.6249290166972256,
+   "params": {
+    "leaf_size": 48,
+    "n_neighbors": 35
+   },
+   "time_s": 3.4
+  },
+  "bow+rf": {
+   "f1_macro": 0.6706074508614159,
+   "accuracy": 0.75,
+   "cv_f1_macro": 0.7419489133421084,
+   "params": {
+    "max_depth": 41,
+    "max_features": "sqrt",
+    "min_samples_leaf": 3,
+    "min_samples_split": 4,
+    "n_estimators": 186
+   },
+   "time_s": 29.4
+  },
+  "tf-idf+nb": {
+   "f1_macro": 0.8887583278373103,
+   "accuracy": 0.895,
+   "cv_f1_macro": 0.8788524517047446,
+   "params": {
+    "alpha": 6.6360850776123375,
+    "fit_prior": false
+   },
+   "time_s": 1.1
+  },
+  "tf-idf+lr": {
+   "f1_macro": 0.9644773279389315,
+   "accuracy": 0.968,
+   "cv_f1_macro": 0.9331055655444122,
+   "params": {
+    "C": 6.6360850776123375,
+    "max_iter": 731
+   },
+   "time_s": 11.2
+  },
+  "tf-idf+svm": {
+   "f1_macro": 0.9677591536272598,
+   "accuracy": 0.971,
+   "cv_f1_macro": 0.9380660398891697,
+   "params": {
+    "C": 1.7765766649807682,
+    "degree": 2,
+    "gamma": 0.24671088435225733
+   },
+   "time_s": 52.6
+  },
+  "tf-idf+knn": {
+   "f1_macro": 0.8569866820925043,
+   "accuracy": 0.873,
+   "cv_f1_macro": 0.8499447918349712,
+   "params": {
+    "leaf_size": 39,
+    "n_neighbors": 47
+   },
+   "time_s": 3.4
+  },
+  "tf-idf+rf": {
+   "f1_macro": 0.7419089552245859,
+   "accuracy": 0.793,
+   "cv_f1_macro": 0.7823250749260233,
+   "params": {
+    "max_depth": 41,
+    "max_features": "sqrt",
+    "min_samples_leaf": 3,
+    "min_samples_split": 4,
+    "n_estimators": 186
+   },
+   "time_s": 30.5
+  },
+  "word2vec+nb": {
+   "f1_macro": null,
+   "accuracy": null,
+   "error": "Negative values in data passed to MultinomialNB (input X)."
+  },
+  "word2vec+lr": {
+   "f1_macro": 0.5661743079139652,
+   "accuracy": 0.658,
+   "cv_f1_macro": 0.5158733951074956,
+   "params": {
+    "C": 6.6360850776123375,
+    "max_iter": 731
+   },
+   "time_s": 2.7
+  },
+  "word2vec+svm": {
+   "f1_macro": 0.7633311075993818,
+   "accuracy": 0.798,
+   "cv_f1_macro": 0.7379560931873597,
+   "params": {
+    "C": 6.6360850776123375,
+    "degree": 3,
+    "gamma": 3.0662510776734475
+   },
+   "time_s": 35.4
+  },
+  "word2vec+knn": {
+   "f1_macro": 0.6300267872909151,
+   "accuracy": 0.653,
+   "cv_f1_macro": 0.610390790890908,
+   "params": {
+    "leaf_size": 42,
+    "n_neighbors": 9
+   },
+   "time_s": 2.8
+  },
+  "word2vec+rf": {
+   "f1_macro": 0.7311890300225273,
+   "accuracy": 0.777,
+   "cv_f1_macro": 0.7388985820176494,
+   "params": {
+    "max_depth": 33,
+    "max_features": "log2",
+    "min_samples_leaf": 2,
+    "min_samples_split": 5,
+    "n_estimators": 139
+   },
+   "time_s": 63.1
+  }
+ },
+ "vectorizer_params": {
+  "bow": {},
+  "tf-idf": {},
+  "word2vec": {
+   "hs": "0",
+   "min_count": "10",
+   "sg": "0",
+   "vector_size": "100",
+   "window": "3",
+   "workers": "1"
+  }
+ },
+ "time_s": 318.3
+}

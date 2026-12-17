@@ -1,0 +1,193 @@
+{
+ "dataset": 205,
+ "column": "cleaned_hm",
+ "target": "predicted_category",
+ "n_raw": 60321,
+ "n_clean": 60321,
+ "n_classes": 7,
+ "n_used": 5000,
+ "results": {
+  "bow+nb": {
+   "f1_macro": 0.6671272333732385,
+   "accuracy": 0.786,
+   "cv_f1_macro": 0.6235858985407622,
+   "params": {
+    "alpha": 0.8632012725909878,
+    "fit_prior": false
+   },
+   "time_s": 1.0
+  },
+  "bow+lr": {
+   "f1_macro": 0.7349485124549517,
+   "accuracy": 0.831,
+   "cv_f1_macro": 0.7050976850873618,
+   "params": {
+    "C": 6.6360850776123375,
+    "max_iter": 731
+   },
+   "time_s": 7.6
+  },
+  "bow+svm": {
+   "f1_macro": 0.5916180605929425,
+   "accuracy": 0.798,
+   "cv_f1_macro": 0.5564825894636848,
+   "params": {
+    "C": 1.5783879853890563,
+    "degree": 3,
+    "gamma": 0.12778531518898434
+   },
+   "time_s": 54.8
+  },
+  "bow+knn": {
+   "f1_macro": 0.3468575518350176,
+   "accuracy": 0.502,
+   "cv_f1_macro": 0.26665621864053446,
+   "params": {
+    "leaf_size": 42,
+    "n_neighbors": 9
+   },
+   "time_s": 3.1
+  },
+  "bow+rf": {
+   "f1_macro": 0.47514808472988573,
+   "accuracy": 0.749,
+   "cv_f1_macro": 0.45027640042686873,
+   "params": {
+    "max_depth": 42,
+    "max_features": "sqrt",
+    "min_samples_leaf": 3,
+    "min_samples_split": 4,
+    "n_estimators": 128
+   },
+   "time_s": 25.7
+  },
+  "tf-idf+nb": {
+   "f1_macro": 0.6405226361391131,
+   "accuracy": 0.78,
+   "cv_f1_macro": 0.6353898793977009,
+   "params": {
+    "alpha": 0.29397976202716886,
+    "fit_prior": false
+   },
+   "time_s": 1.0
+  },
+  "tf-idf+lr": {
+   "f1_macro": 0.593484063576521,
+   "accuracy": 0.795,
+   "cv_f1_macro": 0.5061555351887796,
+   "params": {
+    "C": 6.6360850776123375,
+    "max_iter": 731
+   },
+   "time_s": 9.9
+  },
+  "tf-idf+svm": {
+   "f1_macro": 0.7544086948515132,
+   "accuracy": 0.829,
+   "cv_f1_macro": 0.6640972944235503,
+   "params": {
+    "C": 6.6360850776123375,
+    "degree": 3,
+    "gamma": 3.0662510776734475
+   },
+   "time_s": 46.7
+  },
+  "tf-idf+knn": {
+   "f1_macro": 0.28048679651439823,
+   "accuracy": 0.449,
+   "cv_f1_macro": 0.20388020315467625,
+   "params": {
+    "leaf_size": 42,
+    "n_neighbors": 9
+   },
+   "time_s": 3.9
+  },
+  "tf-idf+rf": {
+   "f1_macro": 0.5090285292630614,
+   "accuracy": 0.739,
+   "cv_f1_macro": 0.4711432849590369,
+   "params": {
+    "max_depth": 41,
+    "max_features": "sqrt",
+    "min_samples_leaf": 3,
+    "min_samples_split": 4,
+    "n_estimators": 186
+   },
+   "time_s": 29.3
+  },
+  "word2vec+nb": {
+   "f1_macro": null,
+   "accuracy": null,
+   "error": "Negative values in data passed to MultinomialNB (input X)."
+  },
+  "word2vec+lr": {
+   "f1_macro": 0.17344438134332135,
+   "accuracy": 0.495,
+   "cv_f1_macro": 0.16252496661719099,
+   "params": {
+    "C": 6.6360850776123375,
+    "max_iter": 731
+   },
+   "time_s": 6.1
+  },
+  "word2vec+svm": {
+   "f1_macro": 0.19716739318331925,
+   "accuracy": 0.42,
+   "cv_f1_macro": 0.1932838595998491,
+   "params": {
+    "C": 6.6360850776123375,
+    "degree": 3,
+    "gamma": 3.0662510776734475
+   },
+   "time_s": 57.6
+  },
+  "word2vec+knn": {
+   "f1_macro": 0.2565083855650162,
+   "accuracy": 0.483,
+   "cv_f1_macro": 0.222025666677681,
+   "params": {
+    "leaf_size": 42,
+    "n_neighbors": 9
+   },
+   "time_s": 2.9
+  },
+  "word2vec+rf": {
+   "f1_macro": 0.3340508220909965,
+   "accuracy": 0.559,
+   "cv_f1_macro": 0.26128507236170057,
+   "params": {
+    "max_depth": 42,
+    "max_features": "sqrt",
+    "min_samples_leaf": 3,
+    "min_samples_split": 4,
+    "n_estimators": 128
+   },
+   "time_s": 87.8
+  }
+ },
+ "vectorizer_params": {
+  "bow": {
+   "binary": "True",
+   "max_df": "0.8",
+   "max_features": "5000",
+   "min_df": "1",
+   "ngram_range": "(1, 2)"
+  },
+  "tf-idf": {
+   "max_df": "0.8",
+   "max_features": "5000",
+   "min_df": "1",
+   "ngram_range": "(1, 2)",
+   "norm": "l1"
+  },
+  "word2vec": {
+   "hs": "0",
+   "min_count": "10",
+   "sg": "0",
+   "vector_size": "100",
+   "window": "3",
+   "workers": "1"
+  }
+ },
+ "time_s": 355.3
+}

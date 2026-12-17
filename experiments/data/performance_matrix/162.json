@@ -1,0 +1,193 @@
+{
+ "dataset": 162,
+ "column": "text",
+ "target": "Y",
+ "n_raw": 41152,
+ "n_clean": 41117,
+ "n_classes": 3,
+ "n_used": 5000,
+ "results": {
+  "bow+nb": {
+   "f1_macro": 0.5833882287142824,
+   "accuracy": 0.625,
+   "cv_f1_macro": 0.5718803090821011,
+   "params": {
+    "alpha": 0.14914622679778672,
+    "fit_prior": false
+   },
+   "time_s": 1.3
+  },
+  "bow+lr": {
+   "f1_macro": 0.6379463589440838,
+   "accuracy": 0.67,
+   "cv_f1_macro": 0.6288459014056705,
+   "params": {
+    "C": 0.8632012725909878,
+    "max_iter": 945
+   },
+   "time_s": 6.3
+  },
+  "bow+svm": {
+   "f1_macro": 0.6113385353905679,
+   "accuracy": 0.635,
+   "cv_f1_macro": 0.6050537923352403,
+   "params": {
+    "C": 2.2364202820542705,
+    "degree": 4,
+    "gamma": 0.01635461931468242
+   },
+   "time_s": 61.7
+  },
+  "bow+knn": {
+   "f1_macro": 0.22578691798969133,
+   "accuracy": 0.261,
+   "cv_f1_macro": 0.24058592170669965,
+   "params": {
+    "leaf_size": 42,
+    "n_neighbors": 9
+   },
+   "time_s": 4.1
+  },
+  "bow+rf": {
+   "f1_macro": 0.4367760209008078,
+   "accuracy": 0.594,
+   "cv_f1_macro": 0.4432649943767562,
+   "params": {
+    "max_depth": 42,
+    "max_features": "sqrt",
+    "min_samples_leaf": 3,
+    "min_samples_split": 4,
+    "n_estimators": 128
+   },
+   "time_s": 23.7
+  },
+  "tf-idf+nb": {
+   "f1_macro": 0.5621583158055017,
+   "accuracy": 0.608,
+   "cv_f1_macro": 0.5800625459494971,
+   "params": {
+    "alpha": 0.14914622679778672,
+    "fit_prior": false
+   },
+   "time_s": 1.1
+  },
+  "tf-idf+lr": {
+   "f1_macro": 0.5915903146648352,
+   "accuracy": 0.663,
+   "cv_f1_macro": 0.5365413823182937,
+   "params": {
+    "C": 6.6360850776123375,
+    "max_iter": 731
+   },
+   "time_s": 4.1
+  },
+  "tf-idf+svm": {
+   "f1_macro": 0.6271489169737863,
+   "accuracy": 0.662,
+   "cv_f1_macro": 0.5998985917656751,
+   "params": {
+    "C": 6.6360850776123375,
+    "degree": 3,
+    "gamma": 3.0662510776734475
+   },
+   "time_s": 61.4
+  },
+  "tf-idf+knn": {
+   "f1_macro": 0.3612855190694995,
+   "accuracy": 0.477,
+   "cv_f1_macro": 0.36446583668704197,
+   "params": {
+    "leaf_size": 42,
+    "n_neighbors": 22
+   },
+   "time_s": 4.3
+  },
+  "tf-idf+rf": {
+   "f1_macro": 0.5395615486652409,
+   "accuracy": 0.626,
+   "cv_f1_macro": 0.5039813094871125,
+   "params": {
+    "max_depth": 42,
+    "max_features": "sqrt",
+    "min_samples_leaf": 3,
+    "min_samples_split": 4,
+    "n_estimators": 128
+   },
+   "time_s": 24.0
+  },
+  "word2vec+nb": {
+   "f1_macro": null,
+   "accuracy": null,
+   "error": "Negative values in data passed to MultinomialNB (input X)."
+  },
+  "word2vec+lr": {
+   "f1_macro": 0.36466890051441986,
+   "accuracy": 0.511,
+   "cv_f1_macro": 0.3537056946104978,
+   "params": {
+    "C": 6.6360850776123375,
+    "max_iter": 731
+   },
+   "time_s": 2.4
+  },
+  "word2vec+svm": {
+   "f1_macro": 0.34242517596001526,
+   "accuracy": 0.39,
+   "cv_f1_macro": 0.346828651694893,
+   "params": {
+    "C": 6.6360850776123375,
+    "degree": 3,
+    "gamma": 3.0662510776734475
+   },
+   "time_s": 44.6
+  },
+  "word2vec+knn": {
+   "f1_macro": 0.4339122582363711,
+   "accuracy": 0.485,
+   "cv_f1_macro": 0.3920238542444617,
+   "params": {
+    "leaf_size": 42,
+    "n_neighbors": 9
+   },
+   "time_s": 2.8
+  },
+  "word2vec+rf": {
+   "f1_macro": 0.43505631854811955,
+   "accuracy": 0.501,
+   "cv_f1_macro": 0.42538247418925995,
+   "params": {
+    "max_depth": 41,
+    "max_features": "sqrt",
+    "min_samples_leaf": 3,
+    "min_samples_split": 4,
+    "n_estimators": 186
+   },
+   "time_s": 87.7
+  }
+ },
+ "vectorizer_params": {
+  "bow": {
+   "binary": "False",
+   "max_df": "0.8",
+   "max_features": "5000",
+   "min_df": "1",
+   "ngram_range": "(1, 2)"
+  },
+  "tf-idf": {
+   "max_df": "0.8",
+   "max_features": "5000",
+   "min_df": "1",
+   "ngram_range": "(1, 2)",
+   "norm": "l1"
+  },
+  "word2vec": {
+   "hs": "0",
+   "min_count": "5",
+   "sg": "0",
+   "vector_size": "100",
+   "window": "3",
+   "workers": "1"
+  }
+ },
+ "time_s": 363.1
+}

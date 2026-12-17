@@ -1,0 +1,187 @@
+{
+ "dataset": 24,
+ "column": "news_article",
+ "target": "news_category",
+ "n_raw": 1742,
+ "n_clean": 1742,
+ "n_classes": 7,
+ "n_used": 1742,
+ "results": {
+  "bow+nb": {
+   "f1_macro": 0.9124212503083369,
+   "accuracy": 0.9140401146131805,
+   "cv_f1_macro": 0.9078822898160838,
+   "params": {
+    "alpha": 1.5783879853890563,
+    "fit_prior": true
+   },
+   "time_s": 0.8
+  },
+  "bow+lr": {
+   "f1_macro": 0.9191293918282902,
+   "accuracy": 0.9197707736389685,
+   "cv_f1_macro": 0.9228832735335072,
+   "params": {
+    "C": 6.6360850776123375,
+    "max_iter": 731
+   },
+   "time_s": 7.3
+  },
+  "bow+svm": {
+   "f1_macro": 0.9073151679458672,
+   "accuracy": 0.9083094555873925,
+   "cv_f1_macro": 0.9129974436623618,
+   "params": {
+    "C": 2.2364202820542705,
+    "degree": 4,
+    "gamma": 0.01635461931468242
+   },
+   "time_s": 18.1
+  },
+  "bow+knn": {
+   "f1_macro": 0.6718013136229922,
+   "accuracy": 0.667621776504298,
+   "cv_f1_macro": 0.5978890362281793,
+   "params": {
+    "leaf_size": 42,
+    "n_neighbors": 9
+   },
+   "time_s": 1.7
+  },
+  "bow+rf": {
+   "f1_macro": 0.8921160763830969,
+   "accuracy": 0.8939828080229226,
+   "cv_f1_macro": 0.8893859263907024,
+   "params": {
+    "max_depth": 25,
+    "max_features": "log2",
+    "min_samples_leaf": 1,
+    "min_samples_split": 3,
+    "n_estimators": 78
+   },
+   "time_s": 21.7
+  },
+  "tf-idf+nb": {
+   "f1_macro": 0.9160344194165885,
+   "accuracy": 0.9169054441260746,
+   "cv_f1_macro": 0.9219195997669188,
+   "params": {
+    "alpha": 0.14914622679778672,
+    "fit_prior": false
+   },
+   "time_s": 0.9
+  },
+  "tf-idf+lr": {
+   "f1_macro": 0.9254447817418574,
+   "accuracy": 0.9255014326647565,
+   "cv_f1_macro": 0.925516340686678,
+   "params": {
+    "C": 6.6360850776123375,
+    "max_iter": 731
+   },
+   "time_s": 7.3
+  },
+  "tf-idf+svm": {
+   "f1_macro": 0.9222096350085343,
+   "accuracy": 0.9226361031518625,
+   "cv_f1_macro": 0.9187037864291211,
+   "params": {
+    "C": 1.7765766649807682,
+    "degree": 2,
+    "gamma": 0.24671088435225733
+   },
+   "time_s": 21.1
+  },
+  "tf-idf+knn": {
+   "f1_macro": 0.8317273867556951,
+   "accuracy": 0.8452722063037249,
+   "cv_f1_macro": 0.8305163579646807,
+   "params": {
+    "leaf_size": 42,
+    "n_neighbors": 9
+   },
+   "time_s": 1.2
+  },
+  "tf-idf+rf": {
+   "f1_macro": 0.8944900003342396,
+   "accuracy": 0.8968481375358166,
+   "cv_f1_macro": 0.9123108781114823,
+   "params": {
+    "max_depth": 43,
+    "max_features": "log2",
+    "min_samples_leaf": 2,
+    "min_samples_split": 5,
+    "n_estimators": 180
+   },
+   "time_s": 24.0
+  },
+  "word2vec+nb": {
+   "f1_macro": null,
+   "accuracy": null,
+   "error": "Negative values in data passed to MultinomialNB (input X)."
+  },
+  "word2vec+lr": {
+   "f1_macro": 0.9001805425689663,
+   "accuracy": 0.9025787965616046,
+   "cv_f1_macro": 0.8967710627391341,
+   "params": {
+    "C": 6.6360850776123375,
+    "max_iter": 731
+   },
+   "time_s": 2.1
+  },
+  "word2vec+svm": {
+   "f1_macro": 0.9050234659092223,
+   "accuracy": 0.9054441260744985,
+   "cv_f1_macro": 0.906593748511534,
+   "params": {
+    "C": 6.6360850776123375,
+    "degree": 3,
+    "gamma": 3.0662510776734475
+   },
+   "time_s": 6.4
+  },
+  "word2vec+knn": {
+   "f1_macro": 0.887955868586978,
+   "accuracy": 0.8911174785100286,
+   "cv_f1_macro": 0.8408961644349088,
+   "params": {
+    "leaf_size": 42,
+    "n_neighbors": 9
+   },
+   "time_s": 1.3
+  },
+  "word2vec+rf": {
+   "f1_macro": 0.9014097855068691,
+   "accuracy": 0.9025787965616046,
+   "cv_f1_macro": 0.9057576415046021,
+   "params": {
+    "max_depth": 25,
+    "max_features": "log2",
+    "min_samples_leaf": 1,
+    "min_samples_split": 3,
+    "n_estimators": 78
+   },
+   "time_s": 25.3
+  }
+ },
+ "vectorizer_params": {
+  "bow": {
+   "binary": "True",
+   "max_df": "0.8",
+   "max_features": "5000",
+   "min_df": "1",
+   "ngram_range": "(1, 2)"
+  },
+  "tf-idf": {},
+  "word2vec": {
+   "hs": "1",
+   "min_count": "10",
+   "sg": "1",
+   "vector_size": "100",
+   "window": "7",
+   "workers": "1"
+  }
+ },
+ "time_s": 233.7
+}

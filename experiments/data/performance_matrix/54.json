@@ -1,0 +1,193 @@
+{
+ "dataset": 54,
+ "column": "reviews",
+ "target": "rates",
+ "n_raw": 3411,
+ "n_clean": 3411,
+ "n_classes": 10,
+ "n_used": 3411,
+ "results": {
+  "bow+nb": {
+   "f1_macro": 0.11473737665764254,
+   "accuracy": 0.15519765739385066,
+   "cv_f1_macro": 0.10613309880913334,
+   "params": {
+    "alpha": 0.29397976202716886,
+    "fit_prior": false
+   },
+   "time_s": 1.3
+  },
+  "bow+lr": {
+   "f1_macro": 0.08626621223436401,
+   "accuracy": 0.16544655929721816,
+   "cv_f1_macro": 0.09842228566724132,
+   "params": {
+    "C": 0.060163078295899286,
+    "max_iter": 927
+   },
+   "time_s": 27.4
+  },
+  "bow+svm": {
+   "f1_macro": 0.06879505821370327,
+   "accuracy": 0.20790629575402636,
+   "cv_f1_macro": 0.0701039802714489,
+   "params": {
+    "C": 2.2364202820542705,
+    "degree": 4,
+    "gamma": 0.01635461931468242
+   },
+   "time_s": 211.5
+  },
+  "bow+knn": {
+   "f1_macro": 0.05562553530783294,
+   "accuracy": 0.09224011713030747,
+   "cv_f1_macro": 0.08086816048558336,
+   "params": {
+    "leaf_size": 42,
+    "n_neighbors": 9
+   },
+   "time_s": 3.5
+  },
+  "bow+rf": {
+   "f1_macro": 0.035758323057953144,
+   "accuracy": 0.212298682284041,
+   "cv_f1_macro": 0.04396357546991886,
+   "params": {
+    "max_depth": 42,
+    "max_features": "sqrt",
+    "min_samples_leaf": 3,
+    "min_samples_split": 4,
+    "n_estimators": 128
+   },
+   "time_s": 24.3
+  },
+  "tf-idf+nb": {
+   "f1_macro": 0.0962568054899992,
+   "accuracy": 0.14494875549048317,
+   "cv_f1_macro": 0.09317694576674938,
+   "params": {
+    "alpha": 0.0010340016434251915,
+    "fit_prior": false
+   },
+   "time_s": 1.2
+  },
+  "tf-idf+lr": {
+   "f1_macro": 0.03581730769230769,
+   "accuracy": 0.21815519765739386,
+   "cv_f1_macro": 0.03571209990894276,
+   "params": {
+    "C": 0.04369339947510315,
+    "max_iter": 755
+   },
+   "time_s": 6.1
+  },
+  "tf-idf+svm": {
+   "f1_macro": 0.04417887662949301,
+   "accuracy": 0.21522693997071743,
+   "cv_f1_macro": 0.0406742007289757,
+   "params": {
+    "C": 6.6360850776123375,
+    "degree": 3,
+    "gamma": 3.0662510776734475
+   },
+   "time_s": 186.3
+  },
+  "tf-idf+knn": {
+   "f1_macro": 0.04243294824336601,
+   "accuracy": 0.2108345534407028,
+   "cv_f1_macro": 0.04995452623591629,
+   "params": {
+    "leaf_size": 48,
+    "n_neighbors": 35
+   },
+   "time_s": 3.3
+  },
+  "tf-idf+rf": {
+   "f1_macro": 0.04143802434125014,
+   "accuracy": 0.21522693997071743,
+   "cv_f1_macro": 0.046145946226374614,
+   "params": {
+    "max_depth": 42,
+    "max_features": "sqrt",
+    "min_samples_leaf": 3,
+    "min_samples_split": 4,
+    "n_estimators": 128
+   },
+   "time_s": 29.8
+  },
+  "word2vec+nb": {
+   "f1_macro": null,
+   "accuracy": null,
+   "error": "Negative values in data passed to MultinomialNB (input X)."
+  },
+  "word2vec+lr": {
+   "f1_macro": 0.06583966969312435,
+   "accuracy": 0.19912152269399708,
+   "cv_f1_macro": 0.08563790884954443,
+   "params": {
+    "C": 6.6360850776123375,
+    "max_iter": 731
+   },
+   "time_s": 3.4
+  },
+  "word2vec+svm": {
+   "f1_macro": 0.10882087492673317,
+   "accuracy": 0.18887262079062958,
+   "cv_f1_macro": 0.09511728638773753,
+   "params": {
+    "C": 6.6360850776123375,
+    "degree": 3,
+    "gamma": 3.0662510776734475
+   },
+   "time_s": 26.6
+  },
+  "word2vec+knn": {
+   "f1_macro": 0.10023057665084165,
+   "accuracy": 0.16544655929721816,
+   "cv_f1_macro": 0.08825717683848204,
+   "params": {
+    "leaf_size": 42,
+    "n_neighbors": 9
+   },
+   "time_s": 2.0
+  },
+  "word2vec+rf": {
+   "f1_macro": 0.055502925355061516,
+   "accuracy": 0.18887262079062958,
+   "cv_f1_macro": 0.06895199242740017,
+   "params": {
+    "max_depth": 25,
+    "max_features": "log2",
+    "min_samples_leaf": 1,
+    "min_samples_split": 3,
+    "n_estimators": 78
+   },
+   "time_s": 66.6
+  }
+ },
+ "vectorizer_params": {
+  "bow": {
+   "binary": "True",
+   "max_df": "0.8",
+   "max_features": "5000",
+   "min_df": "1",
+   "ngram_range": "(1, 3)"
+  },
+  "tf-idf": {
+   "max_df": "0.8",
+   "max_features": "5000",
+   "min_df": "1",
+   "ngram_range": "(1, 3)",
+   "norm": "l1"
+  },
+  "word2vec": {
+   "hs": "1",
+   "min_count": "10",
+   "sg": "1",
+   "vector_size": "100",
+   "window": "7",
+   "workers": "1"
+  }
+ },
+ "time_s": 863.9
+}

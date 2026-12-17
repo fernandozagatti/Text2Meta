@@ -1,0 +1,193 @@
+{
+ "dataset": 33,
+ "column": "tweet_text",
+ "target": "sentiment",
+ "n_raw": 998,
+ "n_clean": 998,
+ "n_classes": 4,
+ "n_used": 998,
+ "results": {
+  "bow+nb": {
+   "f1_macro": 0.6045127194063364,
+   "accuracy": 0.605,
+   "cv_f1_macro": 0.6408549650072114,
+   "params": {
+    "alpha": 1.5783879853890563,
+    "fit_prior": true
+   },
+   "time_s": 0.7
+  },
+  "bow+lr": {
+   "f1_macro": 0.6279635100990234,
+   "accuracy": 0.63,
+   "cv_f1_macro": 0.6461190044306165,
+   "params": {
+    "C": 0.8632012725909878,
+    "max_iter": 945
+   },
+   "time_s": 2.4
+  },
+  "bow+svm": {
+   "f1_macro": 0.5604870804366358,
+   "accuracy": 0.565,
+   "cv_f1_macro": 0.6178783307683645,
+   "params": {
+    "C": 1.5783879853890563,
+    "degree": 3,
+    "gamma": 0.12778531518898434
+   },
+   "time_s": 3.4
+  },
+  "bow+knn": {
+   "f1_macro": 0.2162558819498378,
+   "accuracy": 0.335,
+   "cv_f1_macro": 0.23984406622915513,
+   "params": {
+    "leaf_size": 42,
+    "n_neighbors": 9
+   },
+   "time_s": 1.0
+  },
+  "bow+rf": {
+   "f1_macro": 0.5728294084338954,
+   "accuracy": 0.58,
+   "cv_f1_macro": 0.5906935936737225,
+   "params": {
+    "max_depth": 42,
+    "max_features": "sqrt",
+    "min_samples_leaf": 3,
+    "min_samples_split": 4,
+    "n_estimators": 128
+   },
+   "time_s": 11.4
+  },
+  "tf-idf+nb": {
+   "f1_macro": 0.5554136540480905,
+   "accuracy": 0.56,
+   "cv_f1_macro": 0.6270385479382293,
+   "params": {
+    "alpha": 0.29397976202716886,
+    "fit_prior": false
+   },
+   "time_s": 0.7
+  },
+  "tf-idf+lr": {
+   "f1_macro": 0.6121818583058493,
+   "accuracy": 0.615,
+   "cv_f1_macro": 0.6275682693396559,
+   "params": {
+    "C": 6.6360850776123375,
+    "max_iter": 731
+   },
+   "time_s": 2.0
+  },
+  "tf-idf+svm": {
+   "f1_macro": 0.5714308139661355,
+   "accuracy": 0.58,
+   "cv_f1_macro": 0.6610120551796247,
+   "params": {
+    "C": 6.6360850776123375,
+    "degree": 3,
+    "gamma": 3.0662510776734475
+   },
+   "time_s": 3.2
+  },
+  "tf-idf+knn": {
+   "f1_macro": 0.3755075205624656,
+   "accuracy": 0.41,
+   "cv_f1_macro": 0.1766137592615782,
+   "params": {
+    "leaf_size": 42,
+    "n_neighbors": 9
+   },
+   "time_s": 0.9
+  },
+  "tf-idf+rf": {
+   "f1_macro": 0.5870999148107582,
+   "accuracy": 0.59,
+   "cv_f1_macro": 0.5980942237207004,
+   "params": {
+    "max_depth": 41,
+    "max_features": "sqrt",
+    "min_samples_leaf": 3,
+    "min_samples_split": 4,
+    "n_estimators": 186
+   },
+   "time_s": 11.3
+  },
+  "word2vec+nb": {
+   "f1_macro": null,
+   "accuracy": null,
+   "error": "Negative values in data passed to MultinomialNB (input X)."
+  },
+  "word2vec+lr": {
+   "f1_macro": 0.2582681021930018,
+   "accuracy": 0.38,
+   "cv_f1_macro": 0.2577956460445951,
+   "params": {
+    "C": 6.6360850776123375,
+    "max_iter": 731
+   },
+   "time_s": 1.0
+  },
+  "word2vec+svm": {
+   "f1_macro": 0.3647164370753201,
+   "accuracy": 0.415,
+   "cv_f1_macro": 0.3113475268363119,
+   "params": {
+    "C": 6.6360850776123375,
+    "degree": 3,
+    "gamma": 3.0662510776734475
+   },
+   "time_s": 2.8
+  },
+  "word2vec+knn": {
+   "f1_macro": 0.4930658946787979,
+   "accuracy": 0.5,
+   "cv_f1_macro": 0.5559457723157313,
+   "params": {
+    "leaf_size": 42,
+    "n_neighbors": 9
+   },
+   "time_s": 0.9
+  },
+  "word2vec+rf": {
+   "f1_macro": 0.5170041471396695,
+   "accuracy": 0.515,
+   "cv_f1_macro": 0.5878555898163532,
+   "params": {
+    "max_depth": 38,
+    "max_features": "log2",
+    "min_samples_leaf": 2,
+    "min_samples_split": 3,
+    "n_estimators": 170
+   },
+   "time_s": 17.6
+  }
+ },
+ "vectorizer_params": {
+  "bow": {
+   "binary": "True",
+   "max_df": "0.8",
+   "max_features": "5000",
+   "min_df": "1",
+   "ngram_range": "(1, 2)"
+  },
+  "tf-idf": {
+   "max_df": "0.8",
+   "max_features": "5000",
+   "min_df": "1",
+   "ngram_range": "(1, 2)",
+   "norm": "l1"
+  },
+  "word2vec": {
+   "hs": "0",
+   "min_count": "10",
+   "sg": "0",
+   "vector_size": "100",
+   "window": "3",
+   "workers": "1"
+  }
+ },
+ "time_s": 69.8
+}

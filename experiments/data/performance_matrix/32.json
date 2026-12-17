@@ -1,0 +1,193 @@
+{
+ "dataset": 32,
+ "column": "sentence",
+ "target": "label",
+ "n_raw": 1000,
+ "n_clean": 999,
+ "n_classes": 2,
+ "n_used": 999,
+ "results": {
+  "bow+nb": {
+   "f1_macro": 0.7532169927727834,
+   "accuracy": 0.755,
+   "cv_f1_macro": 0.7616125376605244,
+   "params": {
+    "alpha": 6.6360850776123375,
+    "fit_prior": false
+   },
+   "time_s": 0.6
+  },
+  "bow+lr": {
+   "f1_macro": 0.78997899789979,
+   "accuracy": 0.79,
+   "cv_f1_macro": 0.7571855760211849,
+   "params": {
+    "C": 0.29397976202716886,
+    "max_iter": 798
+   },
+   "time_s": 1.0
+  },
+  "bow+svm": {
+   "f1_macro": 0.7941302000954031,
+   "accuracy": 0.795,
+   "cv_f1_macro": 0.7332969788105582,
+   "params": {
+    "C": 2.2364202820542705,
+    "degree": 4,
+    "gamma": 0.01635461931468242
+   },
+   "time_s": 2.3
+  },
+  "bow+knn": {
+   "f1_macro": 0.5136268343815513,
+   "accuracy": 0.565,
+   "cv_f1_macro": 0.5153628328250388,
+   "params": {
+    "leaf_size": 42,
+    "n_neighbors": 9
+   },
+   "time_s": 1.1
+  },
+  "bow+rf": {
+   "f1_macro": 0.7737272155876807,
+   "accuracy": 0.775,
+   "cv_f1_macro": 0.7255864806505947,
+   "params": {
+    "max_depth": 25,
+    "max_features": "log2",
+    "min_samples_leaf": 1,
+    "min_samples_split": 3,
+    "n_estimators": 78
+   },
+   "time_s": 10.0
+  },
+  "tf-idf+nb": {
+   "f1_macro": 0.7688674505074866,
+   "accuracy": 0.77,
+   "cv_f1_macro": 0.7543729093815109,
+   "params": {
+    "alpha": 0.14914622679778672,
+    "fit_prior": false
+   },
+   "time_s": 0.7
+  },
+  "tf-idf+lr": {
+   "f1_macro": 0.7733625443831684,
+   "accuracy": 0.775,
+   "cv_f1_macro": 0.7474967844401986,
+   "params": {
+    "C": 6.6360850776123375,
+    "max_iter": 731
+   },
+   "time_s": 0.9
+  },
+  "tf-idf+svm": {
+   "f1_macro": 0.7431442169675908,
+   "accuracy": 0.745,
+   "cv_f1_macro": 0.7478684131579891,
+   "params": {
+    "C": 6.6360850776123375,
+    "degree": 3,
+    "gamma": 3.0662510776734475
+   },
+   "time_s": 2.2
+  },
+  "tf-idf+knn": {
+   "f1_macro": 0.42028985507246375,
+   "accuracy": 0.525,
+   "cv_f1_macro": 0.45785952618284015,
+   "params": {
+    "leaf_size": 48,
+    "n_neighbors": 35
+   },
+   "time_s": 0.9
+  },
+  "tf-idf+rf": {
+   "f1_macro": 0.7549938748468712,
+   "accuracy": 0.755,
+   "cv_f1_macro": 0.7170485599840818,
+   "params": {
+    "max_depth": 41,
+    "max_features": "sqrt",
+    "min_samples_leaf": 3,
+    "min_samples_split": 4,
+    "n_estimators": 186
+   },
+   "time_s": 11.0
+  },
+  "word2vec+nb": {
+   "f1_macro": null,
+   "accuracy": null,
+   "error": "Negative values in data passed to MultinomialNB (input X)."
+  },
+  "word2vec+lr": {
+   "f1_macro": 0.6989160979526294,
+   "accuracy": 0.7,
+   "cv_f1_macro": 0.6641004002137562,
+   "params": {
+    "C": 6.6360850776123375,
+    "max_iter": 731
+   },
+   "time_s": 0.8
+  },
+  "word2vec+svm": {
+   "f1_macro": 0.6930946291560103,
+   "accuracy": 0.7,
+   "cv_f1_macro": 0.6536805037543146,
+   "params": {
+    "C": 6.6360850776123375,
+    "degree": 3,
+    "gamma": 3.0662510776734475
+   },
+   "time_s": 2.7
+  },
+  "word2vec+knn": {
+   "f1_macro": 0.7390606182256123,
+   "accuracy": 0.74,
+   "cv_f1_macro": 0.6192532201928515,
+   "params": {
+    "leaf_size": 10,
+    "n_neighbors": 41
+   },
+   "time_s": 1.0
+  },
+  "word2vec+rf": {
+   "f1_macro": 0.6895032051282051,
+   "accuracy": 0.69,
+   "cv_f1_macro": 0.6811608681491285,
+   "params": {
+    "max_depth": 42,
+    "max_features": "sqrt",
+    "min_samples_leaf": 3,
+    "min_samples_split": 4,
+    "n_estimators": 128
+   },
+   "time_s": 13.0
+  }
+ },
+ "vectorizer_params": {
+  "bow": {
+   "binary": "True",
+   "max_df": "0.8",
+   "max_features": "5000",
+   "min_df": "1",
+   "ngram_range": "(1, 2)"
+  },
+  "tf-idf": {
+   "max_df": "0.8",
+   "max_features": "5000",
+   "min_df": "1",
+   "ngram_range": "(1, 2)",
+   "norm": "l1"
+  },
+  "word2vec": {
+   "hs": "0",
+   "min_count": "10",
+   "sg": "0",
+   "vector_size": "100",
+   "window": "5",
+   "workers": "1"
+  }
+ },
+ "time_s": 54.4
+}

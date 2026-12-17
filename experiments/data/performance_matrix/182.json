@@ -1,0 +1,193 @@
+{
+ "dataset": 182,
+ "column": "Text",
+ "target": "IsHatespeech",
+ "n_raw": 1000,
+ "n_clean": 1000,
+ "n_classes": 2,
+ "n_used": 1000,
+ "results": {
+  "bow+nb": {
+   "f1_macro": 0.5403472931562819,
+   "accuracy": 0.82,
+   "cv_f1_macro": 0.5899925503178288,
+   "params": {
+    "alpha": 0.8632012725909878,
+    "fit_prior": false
+   },
+   "time_s": 0.7
+  },
+  "bow+lr": {
+   "f1_macro": 0.6111111111111112,
+   "accuracy": 0.86,
+   "cv_f1_macro": 0.6047640776329611,
+   "params": {
+    "C": 6.6360850776123375,
+    "max_iter": 731
+   },
+   "time_s": 0.9
+  },
+  "bow+svm": {
+   "f1_macro": 0.4594594594594595,
+   "accuracy": 0.85,
+   "cv_f1_macro": 0.4724089371976696,
+   "params": {
+    "C": 1.7765766649807682,
+    "degree": 2,
+    "gamma": 0.24671088435225733
+   },
+   "time_s": 2.5
+  },
+  "bow+knn": {
+   "f1_macro": 0.46236559139784944,
+   "accuracy": 0.86,
+   "cv_f1_macro": 0.46308766577962396,
+   "params": {
+    "leaf_size": 26,
+    "n_neighbors": 37
+   },
+   "time_s": 0.7
+  },
+  "bow+rf": {
+   "f1_macro": 0.46236559139784944,
+   "accuracy": 0.86,
+   "cv_f1_macro": 0.46308766577962396,
+   "params": {
+    "max_depth": 23,
+    "max_features": "log2",
+    "min_samples_leaf": 5,
+    "min_samples_split": 3,
+    "n_estimators": 151
+   },
+   "time_s": 12.0
+  },
+  "tf-idf+nb": {
+   "f1_macro": 0.49454642192072357,
+   "accuracy": 0.81,
+   "cv_f1_macro": 0.5779424375015353,
+   "params": {
+    "alpha": 0.14914622679778672,
+    "fit_prior": false
+   },
+   "time_s": 0.7
+  },
+  "tf-idf+lr": {
+   "f1_macro": 0.46236559139784944,
+   "accuracy": 0.86,
+   "cv_f1_macro": 0.48149187284209644,
+   "params": {
+    "C": 6.6360850776123375,
+    "max_iter": 731
+   },
+   "time_s": 1.1
+  },
+  "tf-idf+svm": {
+   "f1_macro": 0.5178399228543876,
+   "accuracy": 0.85,
+   "cv_f1_macro": 0.5052739796687123,
+   "params": {
+    "C": 6.6360850776123375,
+    "degree": 3,
+    "gamma": 3.0662510776734475
+   },
+   "time_s": 2.1
+  },
+  "tf-idf+knn": {
+   "f1_macro": 0.46236559139784944,
+   "accuracy": 0.86,
+   "cv_f1_macro": 0.4720479000067823,
+   "params": {
+    "leaf_size": 42,
+    "n_neighbors": 9
+   },
+   "time_s": 0.8
+  },
+  "tf-idf+rf": {
+   "f1_macro": 0.46236559139784944,
+   "accuracy": 0.86,
+   "cv_f1_macro": 0.46308766577962396,
+   "params": {
+    "max_depth": 23,
+    "max_features": "log2",
+    "min_samples_leaf": 5,
+    "min_samples_split": 3,
+    "n_estimators": 151
+   },
+   "time_s": 11.6
+  },
+  "word2vec+nb": {
+   "f1_macro": null,
+   "accuracy": null,
+   "error": "Negative values in data passed to MultinomialNB (input X)."
+  },
+  "word2vec+lr": {
+   "f1_macro": 0.46236559139784944,
+   "accuracy": 0.86,
+   "cv_f1_macro": 0.46308766577962396,
+   "params": {
+    "C": 0.04369339947510315,
+    "max_iter": 755
+   },
+   "time_s": 0.5
+  },
+  "word2vec+svm": {
+   "f1_macro": 0.46236559139784944,
+   "accuracy": 0.86,
+   "cv_f1_macro": 0.46308766577962396,
+   "params": {
+    "C": 0.04369339947510315,
+    "degree": 3,
+    "gamma": 5.388550972627239
+   },
+   "time_s": 1.1
+  },
+  "word2vec+knn": {
+   "f1_macro": 0.5178399228543876,
+   "accuracy": 0.85,
+   "cv_f1_macro": 0.4943406187308626,
+   "params": {
+    "leaf_size": 42,
+    "n_neighbors": 9
+   },
+   "time_s": 0.8
+  },
+  "word2vec+rf": {
+   "f1_macro": 0.4594594594594595,
+   "accuracy": 0.85,
+   "cv_f1_macro": 0.4786747176936399,
+   "params": {
+    "max_depth": 25,
+    "max_features": "log2",
+    "min_samples_leaf": 1,
+    "min_samples_split": 3,
+    "n_estimators": 78
+   },
+   "time_s": 14.5
+  }
+ },
+ "vectorizer_params": {
+  "bow": {
+   "binary": "True",
+   "max_df": "0.8",
+   "max_features": "5000",
+   "min_df": "1",
+   "ngram_range": "(1, 3)"
+  },
+  "tf-idf": {
+   "max_df": "0.8",
+   "max_features": "5000",
+   "min_df": "1",
+   "ngram_range": "(1, 2)",
+   "norm": "l1"
+  },
+  "word2vec": {
+   "hs": "0",
+   "min_count": "10",
+   "sg": "0",
+   "vector_size": "100",
+   "window": "3",
+   "workers": "1"
+  }
+ },
+ "time_s": 75.1
+}
